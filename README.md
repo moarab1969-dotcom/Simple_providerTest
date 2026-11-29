@@ -1,16 +1,12 @@
-# untitled43
+# Flutter Provider & Selector State Management
 
-A new Flutter project.
+A practical Flutter application demonstrating efficient state management and performance optimization using the **Provider** package.
 
-## Getting Started
+## Key Features & Concepts Covered
+* **ChangeNotifier & ChangeNotifierProvider:** Managing and exposing reactive application state cleanly across the widget tree.
+* **Granular UI Rebuilds with `Selector`:** Isolating widget rebuilds so only the specific `Text` widget tied to a changed property updates (e.g., updating a counter without rebuilding an unrelated message widget).
+* **Action Triggering with `context.read`:** Dispatching state mutations (`increment`, `decrement`, and `changeMessage`) from button callbacks without causing unnecessary listener rebuilds.
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Tech Stack
+* **Framework:** Flutter & Dart
+* **State Management:** `provider`
